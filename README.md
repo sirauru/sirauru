@@ -16,9 +16,9 @@
  
 I'm a full-stack developer who likes building things for the web and understanding **every layer behind them**, from the button someone clicks to the table where the data lives.
  
-- I ship polished, fast web apps with **Next.js, React, and TypeScript**
+- I build and deploy web apps with **Next.js, React, TypeScript, Node.js, and Tailwind CSS**
 - I design the data layer too: **PostgreSQL, Supabase, Prisma, ERDs**
-- Finishing my **B.S. in Information Technology** at DMMMSU (2022 to 2026)
+- **B.S. in Information Technology** graduate (2022 to 2026)
 - Former **Software Engineering Intern** at Armada Logics Inc. (Jan to Mar 2026)
 - Always up for a chat about code, side projects, or anything on my portfolio
 <br/>
@@ -106,10 +106,8 @@ I'm a full-stack developer who likes building things for the web and understandi
 ## GitHub stats
  
 <div align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=sirauru&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&include_all_commits=true&count_private=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sirauru&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&langs_count=8" alt="Top languages" />
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=sirauru&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&langs_count=8" alt="Top languages" />
 <img src="https://streak-stats.demolab.com?user=sirauru&theme=tokyonight&hide_border=true&background=0d1117" alt="Contribution streak" />
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sirauru&theme=tokyo-night&hide_border=true&bg_color=0d1117&area=true" alt="Contribution graph" width="100%" />
 </div>
 <br/>
 
@@ -118,7 +116,7 @@ I'm a full-stack developer who likes building things for the web and understandi
 | | |
 |---|---|
 | **Building** | Full-stack web apps with Next.js, React, TypeScript, JavaScript, Tailwind CSS, and Node.js |
-| **Strengthening** | Backend architecture, database design, and shipping polished UIs |
+| **Strengthening** | Backend architecture, database design, and building clean UIs |
 | **Open to** | Full-stack and frontend roles, collaborations, and interesting side projects |
  
 <br/>
