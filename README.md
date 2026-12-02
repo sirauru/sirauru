@@ -11,6 +11,7 @@
  
 </div>
 <br/>
+
 ## About me
  
 I'm a full-stack developer who likes building things for the web and understanding **every layer behind them**, from the button someone clicks to the table where the data lives.
@@ -21,6 +22,7 @@ I'm a full-stack developer who likes building things for the web and understandi
 - Former **Software Engineering Intern** at Armada Logics Inc. (Jan to Mar 2026)
 - Always up for a chat about code, side projects, or anything on my portfolio
 <br/>
+
 ## Tech stack
  
 <div align="center">
@@ -40,6 +42,7 @@ I'm a full-stack developer who likes building things for the web and understandi
 <sub>Also comfortable with REST APIs, MVC, OOP, database design, and Agile workflows.</sub>
  
 <br/>
+
 ## Featured projects
  
 > [!TIP]
@@ -99,6 +102,7 @@ I'm a full-stack developer who likes building things for the web and understandi
   <a href="https://jcsongcuan.vercel.app/projects"><img src="https://img.shields.io/badge/See_all_projects-→-2563eb?style=for-the-badge" alt="All projects" /></a>
 </div>
 <br/>
+
 ## GitHub stats
  
 <div align="center">
@@ -108,6 +112,7 @@ I'm a full-stack developer who likes building things for the web and understandi
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=sirauru&theme=tokyo-night&hide_border=true&bg_color=0d1117&area=true" alt="Contribution graph" width="100%" />
 </div>
 <br/>
+
 ## Currently
  
 | | |
@@ -117,6 +122,7 @@ I'm a full-stack developer who likes building things for the web and understandi
 | **Open to** | Full-stack and frontend roles, collaborations, and interesting side projects |
  
 <br/>
+
 ## Let's connect
  
 > [!NOTE]
